@@ -1,0 +1,19 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="beamDL" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D0F1D"/>
+      <stop offset="50%" stop-color="#A6C7B7" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#C9A49B" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="glowDL" cx="40%" cy="60%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#02030a"/>
+  <rect width="1200" height="800" fill="url(#glowDL)"/>
+  <path d="M-150 100 L1100 700" stroke="url(#beamDL)" stroke-width="180" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="1050" cy="160" r="190" fill="rgba(167,199,183,0.14)"/>
+  <circle cx="320" cy="520" r="210" fill="rgba(201,164,155,0.18)"/>
+</svg>
+

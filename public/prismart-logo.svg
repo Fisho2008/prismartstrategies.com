@@ -1,0 +1,19 @@
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="beam" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#A6C7B7"/>
+      <stop offset="80%" stop-color="#8B7DAA"/>
+      <stop offset="100%" stop-color="#C9A49B"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 45 L80 15" stroke="#FFFFFF" stroke-width="4"/>
+    <path d="M80 15 L150 25" stroke="url(#beam)" stroke-width="4"/>
+    <path d="M80 15 L150 15" stroke="#8B7DAA" stroke-width="4" opacity="0.5"/>
+    <path d="M80 15 L150 5" stroke="#A6C7B7" stroke-width="4" opacity="0.5"/>
+  </g>
+  <text x="20" y="55" font-family="Cormorant Garamond, 'Times New Roman', serif" font-weight="600" font-size="18" letter-spacing="0.25em" fill="#FFFFFF">PRISMART</text>
+  <text x="120" y="55" font-family="Inter, 'Helvetica Neue', sans-serif" font-size="10" letter-spacing="0.35em" fill="#C9A49B">STRATEGIES</text>
+</svg>
+

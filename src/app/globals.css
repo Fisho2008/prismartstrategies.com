@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight: #0D0F1D;
+  --color-soft-violet: #8B7DAA;
+  --color-rose-gold: #C9A49B;
+  --color-opaline-green: #A6C7B7;
+  --color-iridescent-silver: #BFC2C7;
+  
+  --font-display: var(--font-cormorant-garamond);
+  --font-sans: var(--font-inter);
+}
+
+:root {
+  --background: #0D0F1D;
+  --foreground: #ffffff;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Prism Light Effects */
+.prism-light {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(167, 201, 183, 0.25), transparent 55%),
+    radial-gradient(circle at 80% 10%, rgba(200, 164, 155, 0.2), transparent 60%),
+    #05060d;
+}
+
+.spectrum-bg {
+  background:
+    radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.08), transparent 50%),
+    radial-gradient(circle at 80% 0%, rgba(167, 199, 183, 0.2), transparent 45%),
+    linear-gradient(120deg, rgba(139, 125, 170, 0.35), transparent 65%),
+    linear-gradient(300deg, rgba(201, 164, 155, 0.25), transparent 60%),
+    #04050d;
+  position: relative;
+  overflow: hidden;
+}
+
+.spectrum-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.05) 0%, transparent 55%);
+  mix-blend-mode: screen;
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.hero-wallpaper {
+  background-image:
+    linear-gradient(120deg, rgba(3, 4, 13, 0.95), rgba(13, 15, 29, 0.75)),
+    url("/images/prism-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.prism-blur-bg {
+  background-image:
+    linear-gradient(120deg, rgba(3, 4, 13, 0.94), rgba(6, 8, 16, 0.85)),
+    url("/images/prism-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  filter: blur(10px);
+  transform: scale(1.05);
+  opacity: 0.85;
+}
+
+.prism-bg-variant {
+  background-image:
+    linear-gradient(160deg, rgba(3, 4, 13, 0.9), rgba(5, 6, 13, 0.75)),
+    url("/images/prism-hero.jpg");
+  background-size: cover;
+  background-position: center right;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  filter: brightness(0.8);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.beam-divider {
+  position: relative;
+}
+
+.beam-divider::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  width: 160px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.6), transparent);
+}
+
+.spectrum-border {
+  border-image: linear-gradient(120deg, #8B7DAA, #A6C7B7, #C9A49B) 1;
+}
